@@ -1,0 +1,5 @@
+/* Optional global tweaks */
+body {
+  background: #f4f6f9;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial;
+}
